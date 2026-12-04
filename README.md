@@ -9,7 +9,7 @@
 - Cut other snakes off and collect their value
 - Hold SPACE for 3 seconds to cash out to your wallet
 
-Play in a desktop browser: **https://viperpit.fun** · Follow on X: [@VIPERPITFUN](https://x.com/VIPERPITFUN) · TikTok: [@viperpit.fun](https://www.tiktok.com/@viperpit.fun)
+Play in a desktop browser: **https://viperpit.fun** · Follow on X: [@VIPERPITFUN](https://x.com/VIPERPITFUN) · TikTok: [@viperpit.fun](https://www.tiktok.com/@viperpit.fun) · Indie Hackers: [viperpitfun](https://www.indiehackers.com/viperpitfun)
 
 ---
 
